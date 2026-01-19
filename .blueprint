@@ -1,0 +1,136 @@
+created:
+    - app/Http/Controllers/UserController.php
+    - app/Http/Controllers/KelasController.php
+    - app/Http/Controllers/SiswaController.php
+    - app/Http/Controllers/AbsensiController.php
+    - app/Http/Controllers/PelanggaranController.php
+    - app/Http/Controllers/SuratBKController.php
+    - app/Http/Controllers/PerusahaanController.php
+    - app/Http/Controllers/PKLController.php
+    - app/Http/Controllers/AlumniController.php
+    - app/Http/Controllers/LowonganController.php
+    - app/Http/Controllers/PenempatanAlumniController.php
+    - database/factories/UserFactory.php
+    - database/factories/KelasFactory.php
+    - database/factories/SiswaFactory.php
+    - database/factories/AbsensiFactory.php
+    - database/factories/PelanggaranFactory.php
+    - database/factories/SuratBKFactory.php
+    - database/factories/PerusahaanFactory.php
+    - database/factories/PKLFactory.php
+    - database/factories/AlumniFactory.php
+    - database/factories/LowonganFactory.php
+    - database/factories/PenempatanAlumniFactory.php
+    - database/migrations/2026_01_11_072928_create_users_table.php
+    - database/migrations/2026_01_11_072929_create_kelas_table.php
+    - database/migrations/2026_01_11_072930_create_siswas_table.php
+    - database/migrations/2026_01_11_072931_create_absensis_table.php
+    - database/migrations/2026_01_11_072932_create_pelanggarans_table.php
+    - database/migrations/2026_01_11_072933_create_surat_b_k_s_table.php
+    - database/migrations/2026_01_11_072934_create_perusahaans_table.php
+    - database/migrations/2026_01_11_072935_create_p_k_l_s_table.php
+    - database/migrations/2026_01_11_072936_create_alumnis_table.php
+    - database/migrations/2026_01_11_072937_create_lowongans_table.php
+    - database/migrations/2026_01_11_072938_create_penempatan_alumnis_table.php
+    - app/Models/User.php
+    - app/Models/Kelas.php
+    - app/Models/Siswa.php
+    - app/Models/Absensi.php
+    - app/Models/Pelanggaran.php
+    - app/Models/SuratBK.php
+    - app/Models/Perusahaan.php
+    - app/Models/PKL.php
+    - app/Models/Alumni.php
+    - app/Models/Lowongan.php
+    - app/Models/PenempatanAlumni.php
+    - tests/Feature/Http/Controllers/UserControllerTest.php
+    - tests/Feature/Http/Controllers/KelasControllerTest.php
+    - tests/Feature/Http/Controllers/SiswaControllerTest.php
+    - tests/Feature/Http/Controllers/AbsensiControllerTest.php
+    - tests/Feature/Http/Controllers/PelanggaranControllerTest.php
+    - tests/Feature/Http/Controllers/SuratBKControllerTest.php
+    - tests/Feature/Http/Controllers/PerusahaanControllerTest.php
+    - tests/Feature/Http/Controllers/PKLControllerTest.php
+    - tests/Feature/Http/Controllers/AlumniControllerTest.php
+    - tests/Feature/Http/Controllers/LowonganControllerTest.php
+    - tests/Feature/Http/Controllers/PenempatanAlumniControllerTest.php
+    - app/Http/Requests/UserStoreRequest.php
+    - app/Http/Requests/UserUpdateRequest.php
+    - app/Http/Requests/KelaStoreRequest.php
+    - app/Http/Requests/KelaUpdateRequest.php
+    - app/Http/Requests/SiswaStoreRequest.php
+    - app/Http/Requests/SiswaUpdateRequest.php
+    - app/Http/Requests/AbsensiStoreRequest.php
+    - app/Http/Requests/AbsensiUpdateRequest.php
+    - app/Http/Requests/PelanggaranStoreRequest.php
+    - app/Http/Requests/PelanggaranUpdateRequest.php
+    - app/Http/Requests/SuratBKStoreRequest.php
+    - app/Http/Requests/SuratBKUpdateRequest.php
+    - app/Http/Requests/PerusahaanStoreRequest.php
+    - app/Http/Requests/PerusahaanUpdateRequest.php
+    - app/Http/Requests/PKLStoreRequest.php
+    - app/Http/Requests/PKLUpdateRequest.php
+    - app/Http/Requests/AlumnusStoreRequest.php
+    - app/Http/Requests/AlumnusUpdateRequest.php
+    - app/Http/Requests/LowonganStoreRequest.php
+    - app/Http/Requests/LowonganUpdateRequest.php
+    - app/Http/Requests/PenempatanAlumnusStoreRequest.php
+    - app/Http/Requests/PenempatanAlumnusUpdateRequest.php
+    - resources/views/user/index.blade.php
+    - resources/views/user/create.blade.php
+    - resources/views/user/show.blade.php
+    - resources/views/user/edit.blade.php
+    - resources/views/kela/index.blade.php
+    - resources/views/kela/create.blade.php
+    - resources/views/kela/show.blade.php
+    - resources/views/kela/edit.blade.php
+    - resources/views/siswa/index.blade.php
+    - resources/views/siswa/create.blade.php
+    - resources/views/siswa/show.blade.php
+    - resources/views/siswa/edit.blade.php
+    - resources/views/absensi/index.blade.php
+    - resources/views/absensi/create.blade.php
+    - resources/views/absensi/show.blade.php
+    - resources/views/absensi/edit.blade.php
+    - resources/views/pelanggaran/index.blade.php
+    - resources/views/pelanggaran/create.blade.php
+    - resources/views/pelanggaran/show.blade.php
+    - resources/views/pelanggaran/edit.blade.php
+    - resources/views/suratBK/index.blade.php
+    - resources/views/suratBK/create.blade.php
+    - resources/views/suratBK/show.blade.php
+    - resources/views/suratBK/edit.blade.php
+    - resources/views/perusahaan/index.blade.php
+    - resources/views/perusahaan/create.blade.php
+    - resources/views/perusahaan/show.blade.php
+    - resources/views/perusahaan/edit.blade.php
+    - resources/views/pKL/index.blade.php
+    - resources/views/pKL/create.blade.php
+    - resources/views/pKL/show.blade.php
+    - resources/views/pKL/edit.blade.php
+    - resources/views/alumnus/index.blade.php
+    - resources/views/alumnus/create.blade.php
+    - resources/views/alumnus/show.blade.php
+    - resources/views/alumnus/edit.blade.php
+    - resources/views/lowongan/index.blade.php
+    - resources/views/lowongan/create.blade.php
+    - resources/views/lowongan/show.blade.php
+    - resources/views/lowongan/edit.blade.php
+    - resources/views/penempatanAlumnus/index.blade.php
+    - resources/views/penempatanAlumnus/create.blade.php
+    - resources/views/penempatanAlumnus/show.blade.php
+    - resources/views/penempatanAlumnus/edit.blade.php
+updated:
+    - routes/web.php
+models:
+    User: { name: string, email: 'string unique', password: string, role: 'enum:admin,guru,bk,walikelas,hubin,bkk', timestamps: timestamps }
+    Kelas: { nama: string, jurusan: string, tingkat: string, walikelas_id: 'id foreign:users', timestamps: timestamps }
+    Siswa: { nis: 'string unique', nama: string, jk: 'enum:L,P', kelas_id: 'id foreign:kelas', alamat: text, no_hp: string, timestamps: timestamps }
+    Absensi: { siswa_id: 'id foreign:siswa', tanggal: date, status: 'enum:hadir,izin,sakit,alpha', keterangan: 'string nullable', timestamps: timestamps }
+    Pelanggaran: { siswa_id: 'id foreign:siswa', tanggal: date, jenis: string, poin: integer, keterangan: 'text nullable', timestamps: timestamps }
+    SuratBK: { siswa_id: 'id foreign:siswa', tanggal: date, perihal: string, isi: text, bk_id: 'id foreign:users', timestamps: timestamps }
+    Perusahaan: { nama: string, alamat: text, kontak: string, bidang: string, timestamps: timestamps }
+    PKL: { siswa_id: 'id foreign:siswa', perusahaan_id: 'id foreign:perusahaan', tgl_mulai: date, tgl_selesai: date, pembimbing_id: 'id foreign:users', timestamps: timestamps }
+    Alumni: { siswa_id: 'id foreign:siswa', tahun_lulus: year, status: 'enum:bekerja,kuliah,wirausaha,belum_bekerja', perusahaan: 'string nullable', jabatan: 'string nullable', timestamps: timestamps }
+    Lowongan: { perusahaan_id: 'id foreign:perusahaan', posisi: string, deskripsi: text, kuota: integer, tgl_tutup: date, timestamps: timestamps }
+    PenempatanAlumni: { alumni_id: 'id foreign:alumni', perusahaan_id: 'id foreign:perusahaan', posisi: string, tanggal_mulai: date, timestamps: timestamps }

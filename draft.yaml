@@ -1,0 +1,110 @@
+models:
+
+  User:
+    name: string
+    email: string unique
+    password: string
+    role: enum:admin,guru,bk,walikelas,hubin,bkk
+    timestamps
+
+  Kelas:
+    nama: string
+    jurusan: string
+    tingkat: string
+    walikelas_id: id foreign:users
+    timestamps
+
+  Siswa:
+    nis: string unique
+    nama: string
+    jk: enum:L,P
+    kelas_id: id foreign:kelas
+    alamat: text
+    no_hp: string
+    timestamps
+
+  Absensi:
+    siswa_id: id foreign:siswa
+    tanggal: date
+    status: enum:hadir,izin,sakit,alpha
+    keterangan: string nullable
+    timestamps
+
+  Pelanggaran:
+    siswa_id: id foreign:siswa
+    tanggal: date
+    jenis: string
+    poin: integer
+    keterangan: text nullable
+    timestamps
+
+  SuratBK:
+    siswa_id: id foreign:siswa
+    tanggal: date
+    perihal: string
+    isi: text
+    bk_id: id foreign:users
+    timestamps
+
+  Perusahaan:
+    nama: string
+    alamat: text
+    kontak: string
+    bidang: string
+    timestamps
+
+  PKL:
+    siswa_id: id foreign:siswa
+    perusahaan_id: id foreign:perusahaan
+    tgl_mulai: date
+    tgl_selesai: date
+    pembimbing_id: id foreign:users
+    timestamps
+
+  Alumni:
+    siswa_id: id foreign:siswa
+    tahun_lulus: year
+    status: enum:bekerja,kuliah,wirausaha,belum_bekerja
+    perusahaan: string nullable
+    jabatan: string nullable
+    timestamps
+
+  Lowongan:
+    perusahaan_id: id foreign:perusahaan
+    posisi: string
+    deskripsi: text
+    kuota: integer
+    tgl_tutup: date
+    timestamps
+
+  PenempatanAlumni:
+    alumni_id: id foreign:alumni
+    perusahaan_id: id foreign:perusahaan
+    posisi: string
+    tanggal_mulai: date
+    timestamps
+
+
+controllers:
+  User:
+    resource
+  Kelas:
+    resource
+  Siswa:
+    resource
+  Absensi:
+    resource
+  Pelanggaran:
+    resource
+  SuratBK:
+    resource
+  Perusahaan:
+    resource
+  PKL:
+    resource
+  Alumni:
+    resource
+  Lowongan:
+    resource
+  PenempatanAlumni:
+    resource
